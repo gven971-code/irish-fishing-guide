@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Irish Fishing Guide | Contact and Booking</title>
+  <meta name="description" content="Contact Irish Fishing Guide and book your next fishing trip using our online booking form.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <h1>Irish Fishing Guide</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="spots.html">Fishing Spots</a></li>
+          <li><a href="species.html">Fish Species</a></li>
+          <li><a href="tips.html">Tips</a></li>
+          <li><a href="weather.html">Weather</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>Book a Fishing Trip</h2>
+
+      <form id="bookingForm">
+        <p>
+          <label for="fullname">Full Name</label><br>
+          <input type="text" id="fullname" name="fullname" required>
+        </p>
+
+        <p>
+          <label for="email">Email</label><br>
+          <input type="email" id="email" name="email" required>
+        </p>
+
+        <p>
+          <label for="date">Preferred Date</label><br>
+          <input type="date" id="date" name="date" required>
+        </p>
+
+        <p>
+          <label for="type">Fishing Type</label><br>
+          <select id="type" name="type">
+            <option value="">Select one</option>
+            <option value="lake">Lake Fishing</option>
+            <option value="river">River Fishing</option>
+            <option value="sea">Sea Fishing</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="message">Message</label><br>
+          <textarea id="message" name="message" rows="5"></textarea>
+        </p>
+
+        <button type="submit">Submit Booking Request</button>
+      </form>
+
+      <p id="formOutput"></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Irish Fishing Guide. Student project for BAA1017 Web Design.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
